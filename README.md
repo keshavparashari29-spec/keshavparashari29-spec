@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Keshav 👋
 
-<!--
-**keshavparashari29-spec/keshavparashari29-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+- 💻 Interested in software development
+- 🌱 Currently learning Git, GitHub, and programming
+- 🎯 Goal: build useful projects and improve every day
+- 🤝 Open to learning and collaborating
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- Git & GitHub
+- HTML
+- CSS
+- JavaScript
+
+## 📂 Projects
+
+- [My GitHub Profile](https://github.com/keshavparashari29-spec/keshavparashari29-spec)
+
+## 📫 Connect With Me
+
+- GitHub: [@keshavparashari29-spec](https://github.com/keshavparashari29-spec)
